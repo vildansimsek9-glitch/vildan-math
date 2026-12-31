@@ -76,4 +76,94 @@ window.MATH_PACKS=[{
     },
     {"type":"pdf","title":"Cevap anahtarı","desc":"Çalışma kağıdı ve A/B yazılıları • 24 sorunun kısa cevapları.","path":"7_sinif_cevap_anahtari.pdf"}
   ]
-}];
+},
+{
+  "id": "6-sinif-1-donem-2-yazili",
+  "grade": "6",
+  "label": "6. SINIF • YAZILI HAZIRLIK",
+  "title": "1. dönem 2. yazılı hazırlık paketi",
+  "description": "Ondalık gösterim, kesir, yüzde, uzunluk, istatistik ve deneysel olasılık.",
+  "stats": [
+    [
+      "20",
+      "animasyonlu problem"
+    ],
+    [
+      "24",
+      "çalışma sorusu"
+    ],
+    [
+      "3",
+      "yazılı provası"
+    ]
+  ],
+  "files": [
+    {
+      "type": "html",
+      "title": "Animasyonlu matematik laboratuvarı",
+      "desc": "6 öğrenme alanı • etkileşimli yüzlük pano, bölme, yüzde, ölçme, veri ve çark.",
+      "path": "6_sinif_matematik_laboratuvari.html"
+    },
+    {
+      "type": "html",
+      "title": "20 aşamalı animasyonlu problem",
+      "desc": "Konu seçimi, adım kontrolü, otomatik oynatma ve hata analizi.",
+      "path": "6_sinif_animasyonlu_problem_cozumleri.html"
+    },
+    {
+      "type": "pdf",
+      "title": "MEBİ tarzı çalışma kağıdı",
+      "desc": "24 özgün açık uçlu soru • 12 sayfa.",
+      "path": "6_sinif_mebi_tarzi_calisma_kagidi.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Çalışma kağıdı – Görselli çözümler",
+      "desc": "24 sorunun aşamalı açıklaması • 12 sayfa.",
+      "path": "6_sinif_calisma_kagidi_cozumleri.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Yazılı A – Orta seviye",
+      "desc": "7 açık uçlu soru • 40 dk • 100 puan • Senaryo 1 dağılımı.",
+      "path": "6_sinif_yazili_A.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Yazılı A – Aşamalı çözümler",
+      "desc": "7 sorunun görselli çözümü.",
+      "path": "6_sinif_yazili_A_cozumleri.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Yazılı B – Üst seviye",
+      "desc": "7 açık uçlu soru • 40 dk • 100 puan • Senaryo 4 dağılımı.",
+      "path": "6_sinif_yazili_B.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Yazılı B – Aşamalı çözümler",
+      "desc": "7 sorunun görselli çözümü.",
+      "path": "6_sinif_yazili_B_cozumleri.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Yazılı C – Zorlayıcı",
+      "desc": "6 açık uçlu soru • 40 dk • 100 puan • Senaryo 5 dağılımı.",
+      "path": "6_sinif_yazili_C.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Yazılı C – Aşamalı çözümler",
+      "desc": "6 sorunun görselli çözümü.",
+      "path": "6_sinif_yazili_C_cozumleri.pdf"
+    },
+    {
+      "type": "pdf",
+      "title": "Cevap anahtarı",
+      "desc": "44 sorunun kısa cevapları • 5 sayfa.",
+      "path": "6_sinif_cevap_anahtari.pdf"
+    }
+  ]
+}
+];
