@@ -5,8 +5,8 @@ window.MATH_PACKS=[{
  stats:[['7','konu'],['44','soru'],['4','interaktif atölye']],
  files:[
  {type:'html',title:'Animasyonlu konu anlatımı',desc:'Görselli dersler, aşamalı çözümler ve etkileşimli matematik deneyleri.',path:'5_sinif_matematik_animasyonlu_atolye.html'},
- {type:'pdf',title:'Konu tarama testleri',desc:'4 test • 32 soru • 8 sayfa',path:'5_sinif_konu_tarama_testleri.pdf'},
- {type:'pdf',title:'Mini yazılı',desc:'12 soru • 3 sayfa • 25 dakika',path:'5_sinif_mini_sinav.pdf'},
- {type:'pdf',title:'Aşamalı çözümler',desc:'44 sorunun açıklamalı çözümleri • 12 sayfa',path:'5_sinif_asamali_cozumler.pdf'}
+ {type:'pdf',title:'Renkli konu tarama testleri',desc:'4 test • 32 soru • 16 sayfa',path:'5_sinif_konu_tarama_testleri.pdf'},
+ {type:'pdf',title:'Renkli mini yazılı',desc:'12 soru • 6 sayfa • 25 dakika',path:'5_sinif_mini_sinav.pdf'},
+ {type:'pdf',title:'Görselli aşamalı çözümler',desc:'44 sorunun renkli ve açıklamalı çözümleri • 22 sayfa',path:'5_sinif_asamali_cozumler.pdf'}
  ]
 }];
